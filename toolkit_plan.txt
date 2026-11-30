@@ -1,0 +1,44 @@
+PERSONAL MINI-TOOLKIT — WEEK 8 PLAN
+
+1. MY THREE TOOLS
+
+Tool 1: Even/Odd Checker
+This tool asks the user for a number and checks whether it is even or odd.
+Concepts: input, variables, conditionals, modulo operator (%), and f-strings.
+
+Tool 2: Simple Calculator
+This tool allows the user to add, subtract, multiply, and divide two numbers.
+Concepts: input, variables, conditionals, loops, and f-strings.
+
+Tool 3: Personal List Manager
+This tool allows the user to add items, view all items, and remove items from a personal list.
+Concepts: lists, loops, conditionals, input, and f-strings.
+
+2. EXACT MENU TEXT
+
+===== WELCOME TO MY PERSONAL MINI-TOOLKIT =====
+
+1. Even/Odd Checker
+2. Simple Calculator
+3. Personal List Manager
+4. Quit
+
+Enter your choice (1-4):
+
+3. CONCEPTS USED
+
+- Variables: Store numbers, choices, and user information.
+- Input and output: Receive information and display messages.
+- Conditionals: Make decisions using if, elif, and else.
+- Loops: Keep the menu running and repeat actions.
+- Lists: Store items that users add or remove.
+- F-strings: Display clear and friendly messages.
+- Comments: Explain what each tool does.
+
+4. PROGRAM BEHAVIOUR
+
+The program will display a welcome message.
+The menu will continue to appear until the user chooses Quit.
+Invalid choices will display a polite error message.
+Each tool will return the user to the main menu when finished.
+The program will display a friendly goodbye message when the user quits.
